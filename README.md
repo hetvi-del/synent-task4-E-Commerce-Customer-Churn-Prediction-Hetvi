@@ -1,1 +1,0 @@
-# synent-task4-E-Commerce-Customer-Churn-Prediction-Hetvi
